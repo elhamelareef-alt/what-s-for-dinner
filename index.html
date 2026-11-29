@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+
+    <nav class="navbar md:navbar-expand bg-white">
+        <div class="container w-75 d-flex justify-content-between p-0">
+            <a class="navbar-brand " href="#"><i class="fa-solid fa-utensils"
+                    style="color: rgb(228, 231, 240);"></i></a>
+            <div class="nav navbar-nav me-auto  flex-column">
+                <h3 class="mb-0 fs-6 fg-black">What's For Dinner</h3>
+                <p class="mb-0 fg-secondary fs-6 fw-lighter">Your daily meal inspiration</p>
+
+            </div>
+            <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer" data-bs-target="#navbarDrawer"
+                aria-controls="navbarDrawer" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon" aria-hidden="true"></span>
+            </button>
+            <dialog class="drawer drawer-end" id="navbarDrawer" aria-labelledby="navbarDrawerLabel">
+                <div class="drawer-header">
+                    <h5 class="drawer-title" id="navbarDrawerLabel">Menu</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close"></button>
+                </div>
+                <div class="drawer-body mb-2 md:mb-0">
+
+                    <div class="navvbar d-flex align-items-center ms-auto">
+                        <i class="fa-solid icons p-4 fs-lg fw-bold  fa-bookmark"></i>
+                        <i class="fa-solid icons p-4 fs-lg fw-bold fa-clock-rotate-left"></i>
+                        <i class="fa-solid icons p-4 fs-lg fw-bold fa-gear"></i>
+                        <img class=" icon w-3 rounded-circle " src="Images_ass_7/avatar-4.jpg">
+                    </div>
+
+
+                </div>
+
+
+            </dialog>
+
+        </div>
+    </nav>
+
+
+    <main>
+        <div class="container w-75 bg-white  ">
+            <div class="content row justify-content-center  ">
+
+                <div class="sm:col-12 md:col-5 ps-0  d-flex position-relative ">
+                    <img id="meal-img" class="w-100 " src="Images_ass_7/photo-1509722747041-616f39b57569.avif">
+                    <div class="d-flex position-absolute m-5 bg-white p-1 stars">
+                        <span class="p-1"><i class="fa-solid fa-star" style="color: rgb(255, 212, 59);"></i></span>
+                        <span id="meal-rating" class="p-1 fg-black fw-bold">4.5</span>
+                        <span id="meal-reviews" class="p-1 fg-secondary fs-sm">(189 reviews)</span>
+
+                    </div>
+                    <div class="card-footer d-flex position-absolute bottom-0 mb-4 rounded-5  bg-white me-3 ms-5">
+                        <div class="p-4">
+                            <i class="fa-solid fa-clock  fs-lg ms-5" style="color: rgb(255, 92, 59);"></i>
+                            <h6 class="fg-secondary">Prep Time</h6 class="fg-secondary">
+                            <span id="prep-time" class="fg-black fw-bold">10 min</span class="fg-black fw-bold">
+                        </div>
+                        <div class="p-4">
+                            <i class="fa-solid fa-fire-burner fs-lg m-auto ms-5" style="color: rgb(241, 9, 9);"></i>
+                            <h6 class="fg-secondary">Cook Time</h6 class="fg-secondary">
+                            <span id="cook-time" class="fg-black fw-bold">5 min</span class="fg-black fw-bold">
+                        </div>
+                        <div class="p-4">
+                            <i class="fa-solid fa-users text-center fs-lg m-auto ms-5"
+                                style="color: rgb(32, 89, 190);"></i>
+                            <h6 class="fg-secondary">Servings</h6>
+                            <span id="Serving" class="fg-black fw-bold">2 people</span>
+                        </div>
+
+                    </div>
+
+                </div>
+                <div class="sm:col-12  md:col-7 section-2 ">
+                    <div class="d-flex justify-content-between p-3 ">
+
+                        <div class=" mt-5">
+                            <span id="meal-level" class=" easy">Easy</span>
+                            <span id="meal-cuisine" class="italian">Italian</span>
+                            <h2 id="meal-title" class="fg-black fs-xl mt-5">Caprese Sandwich</h2>
+                            <p id="meal-desc" class="fg-secondary fw-normal fs-md">Fresh Italian sandwich with
+                                mozzarella, tomato, and
+                                basil</p>
+                        </div>
+                        <div class=" d-flex justify-content-center align-items-center">
+                            <i class="fa-solid fa-bookmark  p-4 m-2 rounded iii"></i>
+                            <i class="fa-solid fa-share-nodes   p-4 m-2 rounded iii"></i>
+                        </div>
+                    </div>
+                    <ul id="instructions-list" class="nav nav-pills sm:col-12  m-auto  d-flex " id="pills-tab"
+                        role="tablist">
+                        <li class="nav-item p-4 m-0" role="presentation">
+                            <button class="nav-link active p-0" id="pills-home-tab" data-bs-toggle="tab"
+                                data-bs-target="#pills-home" type="button" role="tab" aria-controls="pills-home"
+                                aria-selected="true">
+                                <i class="fa-solid fa-list-check"></i><span>Ingredients</span>
+                            </button>
+                        </li>
+                        <li class=" nav-item p-4 m-0" role="presentation">
+                            <button class="nav-link" id="pills-profile-tab" data-bs-toggle="tab"
+                                data-bs-target="#pills-profile" type="button" role="tab" aria-controls="pills-profile"
+                                aria-selected="false"><i class="fa-solid fa-book-open"></i>
+                                <span>Instruction</span></button>
+                        </li>
+
+                        <li class="nav-item p-4 m-0" role="presentation">
+                            <button class="nav-link" id="pills-contact-tab" data-bs-toggle="tab"
+                                data-bs-target="#pills-contact" type="button" role="tab" aria-controls="pills-contact"
+                                aria-selected="false"><i
+                                    class="fa-solid fa-chart-pie"></i><span>Nutrition</span></button>
+                        </li>
+                        <li class="nav-item p-4 m-0" role="presentation">
+                            <button class="nav-link" id="pills-chef-tab" data-bs-toggle="tab"
+                                data-bs-target="#pills-chef" type="button" role="tab" aria-controls="pills-chef"
+                                aria-selected="false"><i class="fa-solid fa-lightbulb"></i><span>Chef's
+                                    Tips</span></button>
+                        </li>
+
+                    </ul>
+                    <div class="tab-content" id="pills-tabContent">
+                        <div class="tab-pane show active" id="pills-home" role="tabpanel"
+                            aria-labelledby="pills-home-tab" tabindex="0">
+                            <div class="container section1">
+                                <ul>
+                                    <li class="p-3"><span class="order2 ">1</span> <span class="write">1 ciabatta
+                                            bread</span></li>
+                                    <li class="p-3"><span class="order2">2</span> <span class="write">200g fresh
+                                            mozzarella, sliced</span></li>
+                                    <li class="p-3"><span class="order2">3</span> <span class="write">2 large tomatoes,
+                                            sliced</span></li>
+                                    <li class="p-3"><span class="order2">4</span> <span class="write">
+                                            Fresh basil leaves</span></li>
+                                    <li class="p-3"><span class="order2">5</span> <span class="write">
+                                            3 tablespoons pesto</span></li>
+                                    <li class="p-3"><span class="order2">6</span> <span class="write">2 tablespoons
+                                            balsamic glaze</span></li>
+                                    <li class="p-3"><span class="order2">7</span> <span class="write">
+                                            Olive oil</span></li>
+                                    <li class="p-3"><span class="order2">8</span> <span class="write">Salt and
+                                            pepper</span></li>
+                                </ul>
+
+                            </div>
+
+
+
+                        </div>
+                        <div class="tab-pane tap-1" id="pills-profile" role="tabpanel"
+                            aria-labelledby="pills-profile-tab" tabindex="0">
+                            <ul>
+                                <li class="p-5 "><span class="order fw-bold">1</span> <span class="write">Slice ciabatta
+                                        bread in half horizontally.</span></li>
+                                <li class="p-5 "><span class="order fw-bold">2</span> <span class="write">Toast bread
+                                        lightly until just crispy.</span></li>
+                                <li class="p-5 "><span class="order fw-bold">3</span> <span class="write">
+                                        Spread pesto on both sides of bread.</span></li>
+                                <li class="p-5 "><span class="order fw-bold">4</span> <span class="write">
+                                        Layer mozzarella slices, tomato slices, and fresh basil leaves.</span></li>
+                                <li class="p-5 "><span class="order fw-bold">5</span> <span class="write">Drizzle with
+                                        olive oil and balsamic glaze. Season with salt and pepper.</span></li>
+                                <li class="p-5 "><span class="order fw-bold">6</span> <span class="write">Close
+                                        sandwich, cut in half, and serve immediately.</span></li>
+
+
+                            </ul>
+                        </div>
+                        <div class="tab-pane " id="pills-contact" role="tabpanel" aria-labelledby="pills-contact-tab"
+                            tabindex="0">
+                            <div class="d-flex sm:col-12  ">
+                                <div
+                                    class=" nutration d-flex justify-content-between sm:col-12 md:col-5 m-5 align-items-center  ">
+                                    <div class=""> <i class="fa-solid fa-fire " style="color: rgb(230, 39, 39);"></i>
+                                        <span>Calories</span>
+                                    </div>
+                                    <div id="cal-val" class="p-2 fw-bolder fg-black fs-2">480 kcal</div>
+                                </div>
+
+                                <div
+                                    class=" nutration d-flex justify-content-between sm:col-12 md:col-5 m-5 align-items-center ">
+                                    <div class=""> <i class="fa-solid fa-dumbbell"
+                                            style="color: rgb(14, 121, 205);"></i>
+                                        <span>Protein</span>
+                                    </div>
+                                    <div id="protein-val" class="p-2 fw-bolder fg-black fs-2">22g</div>
+                                </div>
+                            </div>
+                            <div class="d-flex">
+                                <div
+                                    class=" nutration d-flex justify-content-between sm:col-12 md:col-5 m-5 align-items-center ">
+                                    <div class=""> <i class="fa-solid fa-wheat-awn"
+                                            style="color: rgb(255, 212, 59);"></i>
+                                        <span>Carbohydrates</span>
+                                    </div>
+                                    <div id="carbs-val" class="p-2 fw-bolder fg-black fs-2">48g</div>
+                                </div>
+
+                                <div
+                                    class=" nutration d-flex justify-content-between sm:col-12 md:col-5 m-5 align-items-center ">
+                                    <div class=""> <i class="fa-solid fa-droplet" style="color: rgb(230, 39, 39);"></i>
+                                        <span>Fat</span>
+                                    </div>
+                                    <div id="fat-val" class="p-2 fw-bolder fg-black fs-2">22g</div>
+                                </div>
+
+                            </div>
+                            <div class="d-flex">
+                                <div
+                                    class=" nutration d-flex justify-content-between sm:col-12 md:col-5 m-5 align-items-center ">
+                                    <div class=""><i class="fa-solid fa-seedling" style="color: rgb(40, 129, 102);"></i>
+                                        <span>Fiber</span>
+                                    </div>
+                                    <div id="fiber-val" class="p-2 fw-bolder fg-black fs-2">48g</div>
+                                </div>
+
+                                <div
+                                    class=" nutration d-flex justify-content-between sm:col-12 md:col-5 m-5 align-items-center ">
+                                    <div class=""><i class="fa-solid fa-cube" style="color: rgb(171, 36, 163);"></i>
+                                        <span>Sodium</span>
+                                    </div>
+                                    <div id="sodium-val" class="p-2 fw-bolder fg-black fs-2">680mg</div>
+                                </div>
+
+                            </div>
+                        </div>
+
+                        <div class="tab-pane" id="pills-chef" role="tabpanel" aria-labelledby="pills-chef-tab"
+                            tabindex="0">
+                            <div id="tips-list" class="chef">
+                                <i class="fa-solid fa-check p-1 rounded-circle " style="color: rgb(241, 244, 250);"></i>
+                                <span id="tip-1" class="pb-12">Use ripe, in-season tomatoes for best flavor</span>
+                            </div>
+                            <div class="chef"><i class="fa-solid fa-check p-1 rounded-circle "
+                                    style="color: rgb(241, 244, 250);"></i>
+                                <span id="tip-2" class="pb-12">Buffalo mozzarella is traditional but harder to slice</span>
+                            </div>
+                            <div class="chef"><i class="fa-solid fa-check p-1 rounded-circle "
+                                    style="color: rgb(241, 244, 250);"></i>
+                                <span id="tip-3" class="pb-12">Toast bread lightly - not too crispy</span>
+                            </div>
+                            <div class="chef"><i class="fa-solid fa-check p-1 rounded-circle "
+                                    style="color: rgb(241, 244, 250);"></i>
+                                <span id="tip-4" class="pb-12">Add prosciutto or salami for a heartier sandwich</span>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+
+
+
+                    <button onclick="displayRandomRecipe()" class="footerr"> <i class="fa-solid fa-rotate"></i>Try Another Recipe</button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+
+    <script src="js/all.min.js"></script>
+    <script type="module" src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/index.js"></script>
+
+</html>

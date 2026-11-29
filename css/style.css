@@ -1,0 +1,329 @@
+
+* 
+{
+    box-sizing: border-box;
+}
+
+body 
+{
+    background-color: #FFFBEA;
+}
+.navbar-brand 
+{
+    background-color: #FF4922;
+    width: 50px;
+    height: 50px;
+
+    border-radius: 50%;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.icon 
+{
+    border: #FFB86A solid 2px;
+}
+
+.icons 
+{
+    color: #364153;
+}
+
+.icons:hover 
+{
+    color: #FF4922;
+}
+
+.navbar-toggler-icon 
+{
+    color: #364153;
+}
+
+/* main */
+
+main 
+{
+    background-color: #FFFBEA;
+}
+
+.container 
+{
+    margin-top: 20px;
+    border-radius: 20px;
+}
+
+.content img 
+{
+    height: 700px;
+    object-fit: cover;
+    border-radius: 20px;
+
+}
+
+.content 
+{
+    height: 600px;
+
+    overflow-y: scroll;
+    overflow-y: auto;
+}
+
+
+::-webkit-scrollbar 
+{
+    width: 5px;
+}
+
+
+::-webkit-scrollbar-track 
+{
+    background: #ba7668;
+    ;
+}
+
+
+::-webkit-scrollbar-thumb 
+{
+    background: #FFDBD2;
+    border-radius: 10px;
+}
+
+
+::-webkit-scrollbar-thumb:hover 
+{
+    background: white;
+}
+
+.stars 
+{
+    border-radius: 20px;
+}
+
+.card-footer 
+{
+    width: 90%;
+    justify-content: space-around;
+    padding: 10px;
+}
+
+.nav-pills 
+{
+    --bs-nav-pills-bg: none;
+}
+
+.nav-pills .nav-link.active 
+{
+    background-color: white;
+    position: relative;
+    color: #FF6900;
+}
+
+.nav-pills .nav-link:hover 
+{
+    background-color: white;
+}
+
+.nav-pills .nav-link:focus 
+{
+    background-color: white;
+}
+
+
+
+.nav-pills .nav-link.active::after 
+{
+    content: '';
+    width: 130px;
+    background-color: #FF6900;
+    bottom: 0px;
+    height: 2px;
+    left: 0;
+    position: absolute;
+}
+
+.nav-pills 
+{
+    border-radius: 0;
+    border-bottom: #F1F2F4 solid 1px;
+
+    margin: 2px;
+    padding-bottom: 10px;
+}
+
+li .order 
+{
+    background-color: #FF4922;
+    padding: 10px 20px;
+    border: #FF4922;
+    border-radius: 12px;
+    margin: 10px;
+    width: 100px;
+}
+
+li 
+{
+    list-style: none;
+}
+
+
+.write
+{
+    color: #364153;
+}
+
+
+
+li .order2 
+{
+    background-color: #FF6900;
+    padding: 3.5px 8px;
+    border-radius: 50%;
+    margin: 10px 5px;
+    width: 100px;
+    height: 100px;
+}
+
+.section1
+{
+    background-color: #FFF9EC;
+    padding: 10px;
+}
+
+.footerr 
+{
+    background-color: #FF6900;
+    margin: 10px;
+    border-radius: 20px;
+    padding: 10px;
+}
+
+.nutration
+{
+    background-color: #F9FAFB;
+    color: #828794;
+    padding: 20px 5px;
+    border-radius: 10px;
+}
+
+.fa-fire 
+{
+    background-color: #FFEDD4;
+    padding: 5px 5px;
+}
+
+.fa-dumbbell 
+{
+    background-color: #DBEAFE;
+    padding: 5px 5px;
+}
+
+.fa-wheat-awn 
+{
+    background-color: #FEF9C2;
+    padding: 5px 5px;
+}
+
+.fa-droplet 
+{
+    background-color: #FFE2E2;
+    padding: 5px 5px;
+}
+
+.fa-seedling 
+{
+    background-color: #DBFCE7;
+    padding: 5px 5px;
+}
+
+.fa-check 
+{
+    background-color: #E17100;
+}
+
+.chef 
+{
+    background-color: #FFFBEB;
+    margin: 10px;
+    color: #828794;
+    padding: 20px 5px;
+    border-radius: 15px;
+    border-left: #E17100 solid 4px;
+}
+
+.icccon,
+.fa-share-nodes 
+{
+    background-color: #FFD6A7;
+}
+
+.easy 
+{
+    background-color: #DBFCE7;
+    color: #008658;
+    padding: 3px 10px;
+    border-radius: 20px;
+}
+
+.italian 
+{
+    background-color: #DBEAFE;
+    color: #1447E6;
+    padding: 3px 10px;
+    border-radius: 20px;
+    margin: 5px;
+}
+
+.tap-1 
+{
+    height: 350px;
+    overflow-y: scroll;
+    overflow-y: auto;
+}
+
+.tab-pane 
+{
+    margin-bottom: 10px;
+    border-bottom: solid 1px #F8F8F9;
+}
+
+
+.navbar-toggler:hover 
+{
+    color: #FF4922;
+    background-color: white;
+}
+
+.navbar-toggler-icon:hover 
+{
+    color: #FF4922;
+}
+
+.iii 
+{
+    background-color: #FFEDD4;
+    color: #F54900;
+}
+
+.iii:hover 
+{
+    background-color: #FFD6A7;
+}
+@media (max-width: 768px) 
+{
+    nav .container 
+    {
+        display: flex;
+        justify-content: space-between;
+        width: 100%;
+        margin: auto;
+        padding: 10px;
+    }
+    .drawer-body .navvbar
+    {
+   display: flex;
+   flex-direction: column;
+   margin-right: 300px;
+    }
+}
